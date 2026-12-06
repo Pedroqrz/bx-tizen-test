@@ -1,15 +1,16 @@
 {
-  "name": "@redphx/better-xcloud",
-  "appName": "Better xCloud 2",
-  "version": "0.1.1",
-  "description": "Better xCloud for Tizen TV",
+  "name": "@pedroqrz/bx-tizen-test",
+  "appName": "Better xCloud - Tizen Lab",
+  "version": "0.1.2",
+  "description": "Experimental direct navigation for TizenBrew 2.0.5",
   "packageType": "mods",
   "websiteURL": "https://www.xbox.com/en-US/play",
   "main": "dist/better-xcloud-2.js",
   "author": "redphx",
-  "evaluateScriptOnDocumentStart": true,
+  "evaluateScriptOnDocumentStart": false,
   "repository": {
-    "url": "https://github.com/redphx/better-xcloud-tizen"
+    "url": "https://github.com/Pedroqrz/bx-tizen-test"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "keys": []
 }
